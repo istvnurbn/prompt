@@ -47,7 +47,7 @@
 
 2. Import it:
    - **iPhone and iPad**: Tap the gear icon in the top right corner, then **Themes** > **Import Theme...** and choose the file.
-   - **macOS**: Open **Settings** > **Themes**, click the gear icon and choose to import a theme.
+   - **macOS**: Open **Settings** > **Themes**, click the **...** button, then **Import...** and choose the file.
 3. Select the imported theme. On iPhone and iPad, it is listed below the default themes.
 
 ## Development
