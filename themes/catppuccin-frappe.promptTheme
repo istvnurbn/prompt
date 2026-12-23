@@ -13,182 +13,41 @@
 				<key>CF$UID</key>
 				<integer>3</integer>
 			</dict>
-			<key>ANSIBlackColor</key>
+			<key>name</key>
 			<dict>
 				<key>CF$UID</key>
-				<integer>10</integer>
+				<integer>4</integer>
 			</dict>
-			<key>ANSIBlackColorDark</key>
+			<key>identifier</key>
 			<dict>
 				<key>CF$UID</key>
-				<integer>10</integer>
+				<integer>5</integer>
 			</dict>
-			<key>ANSIBlueColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>18</integer>
-			</dict>
-			<key>ANSIBlueColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>18</integer>
-			</dict>
-			<key>ANSIBrightBlackColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>11</integer>
-			</dict>
-			<key>ANSIBrightBlackColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>11</integer>
-			</dict>
-			<key>ANSIBrightBlueColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>19</integer>
-			</dict>
-			<key>ANSIBrightBlueColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>19</integer>
-			</dict>
-			<key>ANSIBrightCyanColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>23</integer>
-			</dict>
-			<key>ANSIBrightCyanColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>23</integer>
-			</dict>
-			<key>ANSIBrightGreenColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>15</integer>
-			</dict>
-			<key>ANSIBrightGreenColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>15</integer>
-			</dict>
-			<key>ANSIBrightMagentaColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>21</integer>
-			</dict>
-			<key>ANSIBrightMagentaColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>21</integer>
-			</dict>
-			<key>ANSIBrightRedColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>13</integer>
-			</dict>
-			<key>ANSIBrightRedColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>13</integer>
-			</dict>
-			<key>ANSIBrightWhiteColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>25</integer>
-			</dict>
-			<key>ANSIBrightWhiteColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>25</integer>
-			</dict>
-			<key>ANSIBrightYellowColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>17</integer>
-			</dict>
-			<key>ANSIBrightYellowColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>17</integer>
-			</dict>
-			<key>ANSICyanColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>22</integer>
-			</dict>
-			<key>ANSICyanColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>22</integer>
-			</dict>
-			<key>ANSIGreenColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>14</integer>
-			</dict>
-			<key>ANSIGreenColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>14</integer>
-			</dict>
-			<key>ANSIMagentaColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>20</integer>
-			</dict>
-			<key>ANSIMagentaColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>20</integer>
-			</dict>
-			<key>ANSIRedColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>12</integer>
-			</dict>
-			<key>ANSIRedColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>12</integer>
-			</dict>
-			<key>ANSIWhiteColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>24</integer>
-			</dict>
-			<key>ANSIWhiteColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>24</integer>
-			</dict>
-			<key>ANSIYellowColor</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>16</integer>
-			</dict>
-			<key>ANSIYellowColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>16</integer>
-			</dict>
+			<key>locked</key>
+			<false/>
+			<key>opacity</key>
+			<real>1.0</real>
+			<key>opacityDark</key>
+			<real>1.0</real>
+			<key>showTextGlow</key>
+			<false/>
+			<key>useBoldFonts</key>
+			<true/>
+			<key>useBoldFontsDark</key>
+			<true/>
+			<key>usesSeparateDarkTheme</key>
+			<false/>
 			<key>backgroundColor</key>
 			<dict>
 				<key>CF$UID</key>
 				<integer>6</integer>
 			</dict>
-			<key>backgroundColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>6</integer>
-			</dict>
-			<key>boldTextColor</key>
+			<key>textColor</key>
 			<dict>
 				<key>CF$UID</key>
 				<integer>7</integer>
 			</dict>
-			<key>boldTextColorDark</key>
+			<key>boldTextColor</key>
 			<dict>
 				<key>CF$UID</key>
 				<integer>7</integer>
@@ -198,55 +57,196 @@
 				<key>CF$UID</key>
 				<integer>8</integer>
 			</dict>
-			<key>cursorColorDark</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>8</integer>
-			</dict>
-			<key>identifier</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>5</integer>
-			</dict>
-			<key>locked</key>
-			<false/>
-			<key>name</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>4</integer>
-			</dict>
-			<key>opacity</key>
-			<real>1.0</real>
-			<key>opacityDark</key>
-			<real>1.0</real>
 			<key>selectionColor</key>
 			<dict>
 				<key>CF$UID</key>
 				<integer>9</integer>
 			</dict>
-			<key>selectionColorDark</key>
+			<key>ANSIBlackColor</key>
 			<dict>
 				<key>CF$UID</key>
-				<integer>9</integer>
+				<integer>10</integer>
 			</dict>
-			<key>showTextGlow</key>
-			<false/>
-			<key>textColor</key>
+			<key>ANSIRedColor</key>
 			<dict>
 				<key>CF$UID</key>
-				<integer>7</integer>
+				<integer>11</integer>
+			</dict>
+			<key>ANSIGreenColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>12</integer>
+			</dict>
+			<key>ANSIYellowColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>13</integer>
+			</dict>
+			<key>ANSIBlueColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>14</integer>
+			</dict>
+			<key>ANSIMagentaColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>15</integer>
+			</dict>
+			<key>ANSICyanColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>16</integer>
+			</dict>
+			<key>ANSIWhiteColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>17</integer>
+			</dict>
+			<key>ANSIBrightBlackColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>18</integer>
+			</dict>
+			<key>ANSIBrightRedColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>19</integer>
+			</dict>
+			<key>ANSIBrightGreenColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>20</integer>
+			</dict>
+			<key>ANSIBrightYellowColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>21</integer>
+			</dict>
+			<key>ANSIBrightBlueColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>22</integer>
+			</dict>
+			<key>ANSIBrightMagentaColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>23</integer>
+			</dict>
+			<key>ANSIBrightCyanColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>24</integer>
+			</dict>
+			<key>ANSIBrightWhiteColor</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>25</integer>
+			</dict>
+			<key>backgroundColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>6</integer>
 			</dict>
 			<key>textColorDark</key>
 			<dict>
 				<key>CF$UID</key>
 				<integer>7</integer>
 			</dict>
-			<key>useBoldFonts</key>
-			<true/>
-			<key>useBoldFontsDark</key>
-			<true/>
-			<key>usesSeparateDarkTheme</key>
-			<false/>
+			<key>boldTextColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>7</integer>
+			</dict>
+			<key>cursorColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>8</integer>
+			</dict>
+			<key>selectionColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>9</integer>
+			</dict>
+			<key>ANSIBlackColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>10</integer>
+			</dict>
+			<key>ANSIRedColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>11</integer>
+			</dict>
+			<key>ANSIGreenColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>12</integer>
+			</dict>
+			<key>ANSIYellowColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>13</integer>
+			</dict>
+			<key>ANSIBlueColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>14</integer>
+			</dict>
+			<key>ANSIMagentaColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>15</integer>
+			</dict>
+			<key>ANSICyanColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>16</integer>
+			</dict>
+			<key>ANSIWhiteColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>17</integer>
+			</dict>
+			<key>ANSIBrightBlackColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>18</integer>
+			</dict>
+			<key>ANSIBrightRedColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>19</integer>
+			</dict>
+			<key>ANSIBrightGreenColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>20</integer>
+			</dict>
+			<key>ANSIBrightYellowColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>21</integer>
+			</dict>
+			<key>ANSIBrightBlueColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>22</integer>
+			</dict>
+			<key>ANSIBrightMagentaColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>23</integer>
+			</dict>
+			<key>ANSIBrightCyanColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>24</integer>
+			</dict>
+			<key>ANSIBrightWhiteColorDark</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>25</integer>
+			</dict>
 		</dict>
 		<dict>
 			<key>$classes</key>
@@ -283,25 +283,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC4xODggMC4yMDQgMC4yNzU=
-			</data>
+			<data>MC4xODggMC4yMDQgMC4yNzU=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.27450981736183167</real>
-			<key>UIBlue-Double</key>
-			<real>0.27450980392156865</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.20392157137393951</real>
-			<key>UIGreen-Double</key>
-			<real>0.20392156862745098</real>
 			<key>UIRed</key>
-			<real>0.1882352977991104</real>
+			<real>0.18823529411764706</real>
 			<key>UIRed-Double</key>
 			<real>0.18823529411764706</real>
+			<key>UIGreen</key>
+			<real>0.20392156862745098</real>
+			<key>UIGreen-Double</key>
+			<real>0.20392156862745098</real>
+			<key>UIBlue</key>
+			<real>0.27450980392156865</real>
+			<key>UIBlue-Double</key>
+			<real>0.27450980392156865</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -312,25 +310,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC43NzYgMC44MTYgMC45NjE=
-			</data>
+			<data>MC43NzYgMC44MTYgMC45NjE=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.9607843160629272</real>
-			<key>UIBlue-Double</key>
-			<real>0.9607843137254902</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.8156862854957581</real>
-			<key>UIGreen-Double</key>
-			<real>0.8156862745098039</real>
 			<key>UIRed</key>
-			<real>0.7764706015586853</real>
+			<real>0.7764705882352941</real>
 			<key>UIRed-Double</key>
 			<real>0.7764705882352941</real>
+			<key>UIGreen</key>
+			<real>0.8156862745098039</real>
+			<key>UIGreen-Double</key>
+			<real>0.8156862745098039</real>
+			<key>UIBlue</key>
+			<real>0.9607843137254902</real>
+			<key>UIBlue-Double</key>
+			<real>0.9607843137254902</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -341,25 +337,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC45NDkgMC44MzUgMC44MTI=
-			</data>
+			<data>MC45NDkgMC44MzUgMC44MTI=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.8117647171020508</real>
-			<key>UIBlue-Double</key>
-			<real>0.8117647058823529</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.9490196078431372</real>
+			<key>UIRed-Double</key>
+			<real>0.9490196078431372</real>
 			<key>UIGreen</key>
-			<real>0.8352941274642944</real>
+			<real>0.8352941176470589</real>
 			<key>UIGreen-Double</key>
 			<real>0.8352941176470589</real>
-			<key>UIRed</key>
-			<real>0.9490196108818054</real>
-			<key>UIRed-Double</key>
-			<real>0.9490196078431372</real>
+			<key>UIBlue</key>
+			<real>0.8117647058823529</real>
+			<key>UIBlue-Double</key>
+			<real>0.8117647058823529</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -370,25 +364,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC4yODYgMC4zMDYgMC4zODg=
-			</data>
+			<data>MC4yODYgMC4zMDYgMC4zODg=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.38823530077934265</real>
-			<key>UIBlue-Double</key>
-			<real>0.38823529411764707</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.30588236451148987</real>
-			<key>UIGreen-Double</key>
-			<real>0.3058823529411765</real>
 			<key>UIRed</key>
-			<real>0.2862745225429535</real>
+			<real>0.28627450980392155</real>
 			<key>UIRed-Double</key>
 			<real>0.28627450980392155</real>
+			<key>UIGreen</key>
+			<real>0.3058823529411765</real>
+			<key>UIGreen-Double</key>
+			<real>0.3058823529411765</real>
+			<key>UIBlue</key>
+			<real>0.38823529411764707</real>
+			<key>UIBlue-Double</key>
+			<real>0.38823529411764707</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -399,25 +391,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC4zMTggMC4zNDEgMC40Mjc=
-			</data>
+			<data>MC4zMTggMC4zNDEgMC40Mjc=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.4274509847164154</real>
-			<key>UIBlue-Double</key>
-			<real>0.42745098039215684</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.34117648005485535</real>
-			<key>UIGreen-Double</key>
-			<real>0.3411764705882353</real>
 			<key>UIRed</key>
-			<real>0.3176470696926117</real>
+			<real>0.3176470588235294</real>
 			<key>UIRed-Double</key>
 			<real>0.3176470588235294</real>
+			<key>UIGreen</key>
+			<real>0.3411764705882353</real>
+			<key>UIGreen-Double</key>
+			<real>0.3411764705882353</real>
+			<key>UIBlue</key>
+			<real>0.42745098039215684</real>
+			<key>UIBlue-Double</key>
+			<real>0.42745098039215684</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -428,54 +418,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC4zODQgMC40MDggMC41MDI=
-			</data>
+			<data>MC45MDYgMC41MTAgMC41MTg=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.501960813999176</real>
-			<key>UIBlue-Double</key>
-			<real>0.5019607843137255</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.40784314274787903</real>
-			<key>UIGreen-Double</key>
-			<real>0.40784313725490196</real>
 			<key>UIRed</key>
-			<real>0.3843137323856354</real>
-			<key>UIRed-Double</key>
-			<real>0.3843137254901961</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC45MDYgMC41MSAwLjUxOA==
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.5176470875740051</real>
-			<key>UIBlue-Double</key>
-			<real>0.5176470588235295</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.5098039507865906</real>
-			<key>UIGreen-Double</key>
-			<real>0.5098039215686274</real>
-			<key>UIRed</key>
-			<real>0.9058823585510254</real>
+			<real>0.9058823529411765</real>
 			<key>UIRed-Double</key>
 			<real>0.9058823529411765</real>
+			<key>UIGreen</key>
+			<real>0.5098039215686274</real>
+			<key>UIGreen-Double</key>
+			<real>0.5098039215686274</real>
+			<key>UIBlue</key>
+			<real>0.5176470588235295</real>
+			<key>UIBlue-Double</key>
+			<real>0.5176470588235295</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -486,54 +445,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC45MDIgMC40NDMgMC40NDc=
-			</data>
+			<data>MC42NTEgMC44MjAgMC41Mzc=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.4470588266849518</real>
-			<key>UIBlue-Double</key>
-			<real>0.4470588235294118</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.4431372582912445</real>
-			<key>UIGreen-Double</key>
-			<real>0.44313725490196076</real>
 			<key>UIRed</key>
-			<real>0.9019607901573181</real>
-			<key>UIRed-Double</key>
-			<real>0.9019607843137255</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC42NTEgMC44MiAwLjUzNw==
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.5372549295425415</real>
-			<key>UIBlue-Double</key>
-			<real>0.5372549019607843</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.8196078538894653</real>
-			<key>UIGreen-Double</key>
-			<real>0.8196078431372549</real>
-			<key>UIRed</key>
-			<real>0.6509804129600525</real>
+			<real>0.6509803921568628</real>
 			<key>UIRed-Double</key>
 			<real>0.6509803921568628</real>
+			<key>UIGreen</key>
+			<real>0.8196078431372549</real>
+			<key>UIGreen-Double</key>
+			<real>0.8196078431372549</real>
+			<key>UIBlue</key>
+			<real>0.5372549019607843</real>
+			<key>UIBlue-Double</key>
+			<real>0.5372549019607843</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -544,228 +472,104 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC41NTcgMC43OCAwLjQ0Nw==
-			</data>
+			<data>MC44OTggMC43ODQgMC41NjU=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.4470588266849518</real>
-			<key>UIBlue-Double</key>
-			<real>0.4470588235294118</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.7803921699523926</real>
-			<key>UIGreen-Double</key>
-			<real>0.7803921568627451</real>
 			<key>UIRed</key>
-			<real>0.5568627715110779</real>
-			<key>UIRed-Double</key>
-			<real>0.5568627450980392</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC44OTggMC43ODQgMC41NjU=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.5647059082984924</real>
-			<key>UIBlue-Double</key>
-			<real>0.5647058823529412</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.7843137383460999</real>
-			<key>UIGreen-Double</key>
-			<real>0.7843137254901961</real>
-			<key>UIRed</key>
-			<real>0.8980392217636108</real>
+			<real>0.8980392156862745</real>
 			<key>UIRed-Double</key>
 			<real>0.8980392156862745</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC44NTEgMC43MjkgMC40NTE=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.45098039507865906</real>
-			<key>UIBlue-Double</key>
-			<real>0.45098039215686275</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
 			<key>UIGreen</key>
-			<real>0.729411780834198</real>
-			<key>UIGreen-Double</key>
-			<real>0.7294117647058823</real>
-			<key>UIRed</key>
-			<real>0.8509804010391235</real>
-			<key>UIRed-Double</key>
-			<real>0.8509803921568627</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC41NDkgMC42NjcgMC45MzM=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.9333333373069763</real>
-			<key>UIBlue-Double</key>
-			<real>0.9333333333333333</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.6666666865348816</real>
-			<key>UIGreen-Double</key>
-			<real>0.6666666666666666</real>
-			<key>UIRed</key>
-			<real>0.5490196347236633</real>
-			<key>UIRed-Double</key>
-			<real>0.5490196078431373</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC40ODIgMC42MiAwLjk0MQ==
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.9411764740943909</real>
-			<key>UIBlue-Double</key>
-			<real>0.9411764705882353</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.6196078658103943</real>
-			<key>UIGreen-Double</key>
-			<real>0.6196078431372549</real>
-			<key>UIRed</key>
-			<real>0.48235294222831726</real>
-			<key>UIRed-Double</key>
-			<real>0.4823529411764706</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC45NTcgMC43MjIgMC44OTQ=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.8941176533699036</real>
-			<key>UIBlue-Double</key>
-			<real>0.8941176470588236</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.7215686440467834</real>
-			<key>UIGreen-Double</key>
-			<real>0.7215686274509804</real>
-			<key>UIRed</key>
-			<real>0.95686274766922</real>
-			<key>UIRed-Double</key>
-			<real>0.9568627450980393</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC45NDkgMC42NDMgMC44NTk=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.8588235378265381</real>
-			<key>UIBlue-Double</key>
-			<real>0.8588235294117647</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.6431372761726379</real>
-			<key>UIGreen-Double</key>
-			<real>0.6431372549019608</real>
-			<key>UIRed</key>
-			<real>0.9490196108818054</real>
-			<key>UIRed-Double</key>
-			<real>0.9490196078431372</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC41MDYgMC43ODQgMC43NDU=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.7450980544090271</real>
-			<key>UIBlue-Double</key>
-			<real>0.7450980392156863</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.7843137383460999</real>
+			<real>0.7843137254901961</real>
 			<key>UIGreen-Double</key>
 			<real>0.7843137254901961</real>
+			<key>UIBlue</key>
+			<real>0.5647058823529412</real>
+			<key>UIBlue-Double</key>
+			<real>0.5647058823529412</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC41NDkgMC42NjcgMC45MzM=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
 			<key>UIRed</key>
-			<real>0.5058823823928833</real>
+			<real>0.5490196078431373</real>
+			<key>UIRed-Double</key>
+			<real>0.5490196078431373</real>
+			<key>UIGreen</key>
+			<real>0.6666666666666666</real>
+			<key>UIGreen-Double</key>
+			<real>0.6666666666666666</real>
+			<key>UIBlue</key>
+			<real>0.9333333333333333</real>
+			<key>UIBlue-Double</key>
+			<real>0.9333333333333333</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC45NTcgMC43MjIgMC44OTQ=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.9568627450980393</real>
+			<key>UIRed-Double</key>
+			<real>0.9568627450980393</real>
+			<key>UIGreen</key>
+			<real>0.7215686274509804</real>
+			<key>UIGreen-Double</key>
+			<real>0.7215686274509804</real>
+			<key>UIBlue</key>
+			<real>0.8941176470588236</real>
+			<key>UIBlue-Double</key>
+			<real>0.8941176470588236</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC41MDYgMC43ODQgMC43NDU=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.5058823529411764</real>
 			<key>UIRed-Double</key>
 			<real>0.5058823529411764</real>
+			<key>UIGreen</key>
+			<real>0.7843137254901961</real>
+			<key>UIGreen-Double</key>
+			<real>0.7843137254901961</real>
+			<key>UIBlue</key>
+			<real>0.7450980392156863</real>
+			<key>UIBlue-Double</key>
+			<real>0.7450980392156863</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -776,54 +580,23 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC4zNTMgMC43NDkgMC43MQ==
-			</data>
+			<data>MC42NDcgMC42NzggMC44MDg=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.7098039388656616</real>
-			<key>UIBlue-Double</key>
-			<real>0.7098039215686275</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.7490196228027344</real>
-			<key>UIGreen-Double</key>
-			<real>0.7490196078431373</real>
 			<key>UIRed</key>
-			<real>0.3529411852359772</real>
-			<key>UIRed-Double</key>
-			<real>0.35294117647058826</real>
-		</dict>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
-				<integer>2</integer>
-			</dict>
-			<key>NSColorSpace</key>
-			<integer>2</integer>
-			<key>NSRGB</key>
-			<data>
-			MC42NDcgMC42NzggMC44MDg=
-			</data>
-			<key>UIAlpha</key>
-			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.8078431487083435</real>
-			<key>UIBlue-Double</key>
-			<real>0.807843137254902</real>
-			<key>UIColorComponentCount</key>
-			<integer>4</integer>
-			<key>UIGreen</key>
-			<real>0.6784313917160034</real>
-			<key>UIGreen-Double</key>
-			<real>0.6784313725490196</real>
-			<key>UIRed</key>
-			<real>0.6470588445663452</real>
+			<real>0.6470588235294118</real>
 			<key>UIRed-Double</key>
 			<real>0.6470588235294118</real>
+			<key>UIGreen</key>
+			<real>0.6784313725490196</real>
+			<key>UIGreen-Double</key>
+			<real>0.6784313725490196</real>
+			<key>UIBlue</key>
+			<real>0.807843137254902</real>
+			<key>UIBlue-Double</key>
+			<real>0.807843137254902</real>
 		</dict>
 		<dict>
 			<key>$class</key>
@@ -834,25 +607,212 @@
 			<key>NSColorSpace</key>
 			<integer>2</integer>
 			<key>NSRGB</key>
-			<data>
-			MC43MSAwLjc0OSAwLjg4Ng==
-			</data>
+			<data>MC4zODQgMC40MDggMC41MDI=</data>
 			<key>UIAlpha</key>
 			<real>1.0</real>
-			<key>UIBlue</key>
-			<real>0.886274516582489</real>
-			<key>UIBlue-Double</key>
-			<real>0.8862745098039215</real>
 			<key>UIColorComponentCount</key>
 			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.3843137254901961</real>
+			<key>UIRed-Double</key>
+			<real>0.3843137254901961</real>
 			<key>UIGreen</key>
-			<real>0.7490196228027344</real>
+			<real>0.40784313725490196</real>
+			<key>UIGreen-Double</key>
+			<real>0.40784313725490196</real>
+			<key>UIBlue</key>
+			<real>0.5019607843137255</real>
+			<key>UIBlue-Double</key>
+			<real>0.5019607843137255</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC45MDIgMC40NDMgMC40NDc=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.9019607843137255</real>
+			<key>UIRed-Double</key>
+			<real>0.9019607843137255</real>
+			<key>UIGreen</key>
+			<real>0.44313725490196076</real>
+			<key>UIGreen-Double</key>
+			<real>0.44313725490196076</real>
+			<key>UIBlue</key>
+			<real>0.4470588235294118</real>
+			<key>UIBlue-Double</key>
+			<real>0.4470588235294118</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC41NTcgMC43ODAgMC40NDc=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.5568627450980392</real>
+			<key>UIRed-Double</key>
+			<real>0.5568627450980392</real>
+			<key>UIGreen</key>
+			<real>0.7803921568627451</real>
+			<key>UIGreen-Double</key>
+			<real>0.7803921568627451</real>
+			<key>UIBlue</key>
+			<real>0.4470588235294118</real>
+			<key>UIBlue-Double</key>
+			<real>0.4470588235294118</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC44NTEgMC43MjkgMC40NTE=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.8509803921568627</real>
+			<key>UIRed-Double</key>
+			<real>0.8509803921568627</real>
+			<key>UIGreen</key>
+			<real>0.7294117647058823</real>
+			<key>UIGreen-Double</key>
+			<real>0.7294117647058823</real>
+			<key>UIBlue</key>
+			<real>0.45098039215686275</real>
+			<key>UIBlue-Double</key>
+			<real>0.45098039215686275</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC40ODIgMC42MjAgMC45NDE=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.4823529411764706</real>
+			<key>UIRed-Double</key>
+			<real>0.4823529411764706</real>
+			<key>UIGreen</key>
+			<real>0.6196078431372549</real>
+			<key>UIGreen-Double</key>
+			<real>0.6196078431372549</real>
+			<key>UIBlue</key>
+			<real>0.9411764705882353</real>
+			<key>UIBlue-Double</key>
+			<real>0.9411764705882353</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC45NDkgMC42NDMgMC44NTk=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.9490196078431372</real>
+			<key>UIRed-Double</key>
+			<real>0.9490196078431372</real>
+			<key>UIGreen</key>
+			<real>0.6431372549019608</real>
+			<key>UIGreen-Double</key>
+			<real>0.6431372549019608</real>
+			<key>UIBlue</key>
+			<real>0.8588235294117647</real>
+			<key>UIBlue-Double</key>
+			<real>0.8588235294117647</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC4zNTMgMC43NDkgMC43MTA=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>0.35294117647058826</real>
+			<key>UIRed-Double</key>
+			<real>0.35294117647058826</real>
+			<key>UIGreen</key>
+			<real>0.7490196078431373</real>
 			<key>UIGreen-Double</key>
 			<real>0.7490196078431373</real>
+			<key>UIBlue</key>
+			<real>0.7098039215686275</real>
+			<key>UIBlue-Double</key>
+			<real>0.7098039215686275</real>
+		</dict>
+		<dict>
+			<key>$class</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>2</integer>
+			</dict>
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>MC43MTAgMC43NDkgMC44ODY=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
 			<key>UIRed</key>
-			<real>0.7098039388656616</real>
+			<real>0.7098039215686275</real>
 			<key>UIRed-Double</key>
 			<real>0.7098039215686275</real>
+			<key>UIGreen</key>
+			<real>0.7490196078431373</real>
+			<key>UIGreen-Double</key>
+			<real>0.7490196078431373</real>
+			<key>UIBlue</key>
+			<real>0.8862745098039215</real>
+			<key>UIBlue-Double</key>
+			<real>0.8862745098039215</real>
 		</dict>
 	</array>
 	<key>$top</key>

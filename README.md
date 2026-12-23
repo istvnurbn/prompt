@@ -52,10 +52,11 @@
 
 ## Development
 
-The files in `themes/` are generated. Edit [`generate.py`](generate.py), then run it with Python 3.8 or newer:
+The files in `themes/` are generated. Edit [`prompt.tera`](prompt.tera), run it with [Whiskers](https://whiskers.catppuccin.com/), then check the result with Python 3.8 or newer:
 
 ```bash
-python3 generate.py
+whiskers prompt.tera
+python3 test.py
 ```
 
 ## 💝 Thanks to

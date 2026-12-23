@@ -1,0 +1,166 @@
+---
+whiskers:
+  version: "^2.10.0"
+  matrix:
+    - theme: ["latte", "frappe", "macchiato", "mocha", "latte-frappe", "latte-macchiato", "latte-mocha"]
+  filename: "themes/catppuccin-{{ theme }}.promptTheme"
+
+# Fixed, so regenerating does not change a theme's identity in Prompt.
+identifiers:
+  latte: "E9F4F245-8520-5F8E-9BF0-3F164955954E"
+  frappe: "CB1182E0-2D94-55D0-8B09-5A38CB31DCA3"
+  macchiato: "9EEC9BD7-E399-5895-BCFA-A1462C231A00"
+  mocha: "B627F098-7264-5D8E-A991-48FFBCAD18A5"
+  latte-frappe: "1ED567B0-9004-5A77-A352-319F1A67F9F4"
+  latte-macchiato: "147126AF-50F5-55DF-B504-1BB7468F0DB0"
+  latte-mocha: "0DCCEE6C-268C-5FD6-953F-2648BEE1DCCC"
+---
+{#- A .promptTheme is an NSKeyedArchiver plist: objects refer to each other by their index in $objects. -#}
+
+{%- macro ref(key, uid) %}
+			<key>{{ key }}</key>
+			<dict>
+				<key>CF$UID</key>
+				<integer>{{ uid }}</integer>
+			</dict>
+{%- endmacro -%}
+
+{#- Base64 of a channel as "0.000" to "1.000". Whiskers has no base64 filter, but at this fixed
+    width each digit always maps to the same characters. The caller adds "g" for the space
+    before the next channel, or "=" for the padding at the end. -#}
+{%- macro base64(channel) -%}
+  {%- set n = channel * 1000 / 255 | round | int -%}
+  {%- set tenths = n % 1000 / 100 | int -%}
+  {%- set hundredths = n % 100 / 10 | int -%}
+  {%- set thousandths = n % 10 -%}
+  {%- set a = ["w", "x", "y", "z", "0", "1", "2", "3", "4", "5"] -%}
+  {%- set b = ["MD", "MT", "Mj", "Mz", "ND", "NT", "Nj", "Nz", "OD", "OT"] -%}
+  {%- set c = ["A", "E", "I", "M", "Q", "U", "Y", "c", "g", "k"] -%}
+  {{ if(cond=n == 1000, t="MS4", f="MC4") }}{{ a[tenths] }}{{ b[hundredths] }}{{ c[thousandths] }}
+{%- endmacro -%}
+
+{%- macro color(color) %}
+		<dict>
+			{{- self::ref(key="$class", uid=2) }}
+			<key>NSColorSpace</key>
+			<integer>2</integer>
+			<key>NSRGB</key>
+			<data>{{ self::base64(channel=color.rgb.r) }}g{{ self::base64(channel=color.rgb.g) }}g{{ self::base64(channel=color.rgb.b) }}=</data>
+			<key>UIAlpha</key>
+			<real>1.0</real>
+			<key>UIColorComponentCount</key>
+			<integer>4</integer>
+			<key>UIRed</key>
+			<real>{{ color.rgb.r / 255 }}</real>
+			<key>UIRed-Double</key>
+			<real>{{ color.rgb.r / 255 }}</real>
+			<key>UIGreen</key>
+			<real>{{ color.rgb.g / 255 }}</real>
+			<key>UIGreen-Double</key>
+			<real>{{ color.rgb.g / 255 }}</real>
+			<key>UIBlue</key>
+			<real>{{ color.rgb.b / 255 }}</real>
+			<key>UIBlue-Double</key>
+			<real>{{ color.rgb.b / 255 }}</real>
+		</dict>
+{%- endmacro -%}
+
+{#- The offsets in color_refs must match the order of colors. -#}
+{%- macro color_refs(flavor, suffix, uid) %}
+  {{- self::ref(key="backgroundColor" ~ suffix, uid=uid) }}
+  {{- self::ref(key="textColor" ~ suffix, uid=uid + 1) }}
+  {{- self::ref(key="boldTextColor" ~ suffix, uid=uid + 1) }}
+  {{- self::ref(key="cursorColor" ~ suffix, uid=uid + 2) }}
+  {{- self::ref(key="selectionColor" ~ suffix, uid=uid + 3) }}
+  {%- for _, ansi in flavor.ansi_colors %}
+    {%- set name = ansi.name | replace(from=" ", to="") %}
+    {{- self::ref(key="ANSI" ~ name ~ "Color" ~ suffix, uid=uid + 4 + ansi.code) }}
+  {%- endfor %}
+{%- endmacro -%}
+
+{%- macro colors(flavor) %}
+  {{- self::color(color=flavor.colors.base) }}
+  {{- self::color(color=flavor.colors.text) }}
+  {{- self::color(color=flavor.colors.rosewater) }}
+  {#- The style guide asks for Overlay 2 at 20-30% opacity, but Prompt exports opaque selection colors. #}
+  {{- self::color(color=flavor.colors.overlay2 | mix(color=flavor.colors.base, amount=0.25)) }}
+  {%- for _, ansi in flavor.ansi_colors %}
+    {{- self::color(color=ansi) }}
+  {%- endfor %}
+{%- endmacro -%}
+
+{%- set parts = theme | split(pat="-") -%}
+{%- set light = flavors | get(key=parts | first) -%}
+{%- set dark = flavors | get(key=parts | last) -%}
+{%- set separate = light.identifier != dark.identifier -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>$archiver</key>
+	<string>NSKeyedArchiver</string>
+	<key>$objects</key>
+	<array>
+		<string>$null</string>
+		<dict>
+			{{- self::ref(key="$class", uid=3) }}
+			{{- self::ref(key="name", uid=4) }}
+			{{- self::ref(key="identifier", uid=5) }}
+			<key>locked</key>
+			<false/>
+			<key>opacity</key>
+			<real>1.0</real>
+			<key>opacityDark</key>
+			<real>1.0</real>
+			<key>showTextGlow</key>
+			<false/>
+			<key>useBoldFonts</key>
+			<true/>
+			<key>useBoldFontsDark</key>
+			<true/>
+			<key>usesSeparateDarkTheme</key>
+			<{{ separate }}/>
+			{{- self::color_refs(flavor=light, suffix="", uid=6) }}
+			{{- self::color_refs(flavor=dark, suffix="Dark", uid=if(cond=separate, t=26, f=6)) }}
+		</dict>
+		<dict>
+			<key>$classes</key>
+			<array>
+				<string>UIColor</string>
+				<string>NSObject</string>
+			</array>
+			<key>$classhints</key>
+			<array>
+				<string>NSColor</string>
+			</array>
+			<key>$classname</key>
+			<string>UIColor</string>
+		</dict>
+		<dict>
+			<key>$classes</key>
+			<array>
+				<string>PMTTheme</string>
+				<string>PMTThemeNotSynced</string>
+				<string>SNKObject</string>
+				<string>NSObject</string>
+			</array>
+			<key>$classname</key>
+			<string>PMTTheme</string>
+		</dict>
+		<string>Catppuccin {{ light.name }}{% if separate %} + {{ dark.name }}{% endif %}</string>
+		<string>{{ identifiers[theme] }}</string>
+		{{- self::colors(flavor=light) }}
+		{%- if separate %}{{ self::colors(flavor=dark) }}{% endif %}
+	</array>
+	<key>$top</key>
+	<dict>
+		<key>root</key>
+		<dict>
+			<key>CF$UID</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+	<key>$version</key>
+	<integer>100000</integer>
+</dict>
+</plist>
